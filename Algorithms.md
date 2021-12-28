@@ -1,5 +1,3 @@
-Classes:
-
 Node: represents a vertex in a graph and contains its GeoLocation which is represented by tuple and key.
 
 Edge: represents an edge in a graph and contains source, destination, and the weight of the edge.
