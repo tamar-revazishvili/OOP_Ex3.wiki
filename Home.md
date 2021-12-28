@@ -12,14 +12,14 @@ A1:
 ![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A1.png)
 
 A2:
-https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A2.png
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A2.png)
 
 A3:
 ![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A3.png)
 
 A4:
-https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A4.png
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A4.png)
 
 A5:
-https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A5.png
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A5.png)
 
