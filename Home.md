@@ -66,3 +66,13 @@ G3: Center-5ms, Isconnected-4ms, ShoretstPath-8ms, ShoretstPathDist-6ms, TSP-7ms
 100,000 nodes: Center- * , Isconnected- * , ShoretstPath- * , ShoretstPathDist- * , TSP- *.
 
 1,000,000 nodes: Center- * , Isconnected- * , ShoretstPath- * , ShoretstPathDist- *, TSP- *.
+
+All the tests above been tested on the computer with the properties below:
+
+Operating system:	Windows 11 Home
+
+Processor:	Intel(R) Core(TM) i7-8565U CPU @ 1.80GHz   1.99 GHz
+
+Installed RAM:	16.0 GB (15.8 GB usable)
+
+System type:	64-bit operating system, x64-based processor
