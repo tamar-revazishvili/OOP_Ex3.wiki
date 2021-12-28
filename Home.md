@@ -30,8 +30,8 @@ G1-G3 graphs(Pyhton & JAVA)-
 Python G1:
 ![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/pythonPLOT/G1Pplot.png)
 
-Java G1:
 ![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/JAVA/G1.png)
+Java G1:
 
 Python G2:
 ![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/pythonPLOT/G2Pplot.png)
