@@ -5,6 +5,8 @@ At first, we will show if there are any differences between our graph drawing on
 
 Pyhton plot function(matplotlib):
 
+A0-A5 graphs-
+
 A0:
 ![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A0.png)
 
