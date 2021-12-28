@@ -5,45 +5,47 @@ At first, we will show if there are any differences between our graph drawing on
 
 Pyhton plot function(matplotlib):
 
+T0 graph-
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/T0.png)
 A0-A5 graphs-
 
 A0:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A0.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/A0.png)
 
 A1:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A1.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/A1.png)
 
 A2:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A2.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/A2.png)
 
 A3:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A3.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/A3.png)
 
 A4:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A4.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/A4.png)
 
 A5:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/OriginalPLOT/A5.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/A5.png)
 
 G1-G3 graphs(Pyhton & JAVA)-
 
 Python G1:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/pythonPLOT/G1Pplot.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/G1.png)
 
 Java G1:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/JAVA/G1.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/JAVA/G1.png)
 
 Python G2:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/pythonPLOT/G2Pplot.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/G2.png)
 
 Java G2:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/JAVA/G2.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/JAVA/G2.png)
 
 Python G3:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/Python/pythonPLOT/G3Pplot.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/G3.png)
 
 Java G3:
-![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/JAVA/G3.png)
+![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/JAVA/G3.png)
 
 As we can see we got the same graph drawing on both assignments.
 
