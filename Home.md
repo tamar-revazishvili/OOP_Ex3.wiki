@@ -7,6 +7,7 @@ Pyhton plot function(matplotlib):
 
 T0 graph-
 ![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/WIKI%20algo%20images/T0.png)
+
 A0-A5 graphs-
 
 A0:
