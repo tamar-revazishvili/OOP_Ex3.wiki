@@ -44,3 +44,25 @@ Python G3:
 
 Java G3:
 ![](https://github.com/tamar-revazishvili/OOP_Ex3/blob/main/Ex3/Wikiplotimages/JAVA/G3.png)
+
+As we can see we got the same graph drawing on both assignments.
+
+Now we check if there is any run time differences between the functions we used on both assignments(JAVA & Python).
+
+*Too much time
+
+JAVA:
+
+G1:Center-2ms, Isconnected-1ms, ShoretstPath-1ms, ShoretstPathDist-1ms, TSP-1ms.
+
+G2: Center-3ms, Isconnected-3ms, ShoretstPath-9ms, ShoretstPathDist-5ms, TSP-16ms.
+
+G3: Center-5ms, Isconnected-4ms, ShoretstPath-8ms, ShoretstPathDist-6ms, TSP-7ms.
+
+1,000 nodes: Center-3447ms, Isconnected-12ms, ShoretstPath-3769ms, ShoretstPathDist-3350ms, TSP-4128ms.
+
+10,000 nodes: Center- * , Isconnected-23550ms, ShoretstPath-*, ShoretstPathDist- * , TSP- *.
+
+100,000 nodes: Center- * , Isconnected- * , ShoretstPath- * , ShoretstPathDist- * , TSP- *.
+
+1,000,000 nodes: Center- * , Isconnected- * , ShoretstPath- * , ShoretstPathDist- *, TSP- *.
