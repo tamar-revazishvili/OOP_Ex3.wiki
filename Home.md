@@ -70,6 +70,36 @@ G3: Center-5ms, Isconnected-4ms, ShoretstPath-8ms, ShoretstPathDist-6ms, TSP-7ms
 
 1,000,000 nodes: Center- * , Isconnected- * , ShoretstPath- * , ShoretstPathDist- *, TSP- *.
 
+Python:
+
+A0:Centerpoint-0ms, Save-0ms, Load-0ms, ShoretstPath-0ms, TSP-1ms
+
+A1:Centerpoint-1ms, Save-1ms, Load-1ms, ShoretstPath-1ms, TSP-1ms.
+
+A2:Centerpoint-4ms, Save-1ms, Load-1ms, ShoretstPath-8ms, TSP-4ms.
+
+A3:Centerpoint-19ms, Save-1ms, Load-1ms, ShoretstPath-18ms, TSP-16ms.
+
+A4:Centerpoint-10ms, Save-1ms, Load-1ms, ShoretstPath-9ms, TSP-8ms.
+
+A5:Centerpoint-13ms, Save-1ms, Load-1ms, ShoretstPath-16ms, TSP-13ms.
+
+G1:Centerpoint-1ms, Save-1ms, Load-1ms, ShoretstPath-0ms, TSP-1ms.
+
+G2:Centerpoint-6ms, Save-1ms, Load-1ms, ShoretstPath-5ms, TSP-6ms.
+
+G3:Centerpoint-15ms, Save-1ms, Load-1ms, ShoretstPath-18ms, TSP-16ms.
+
+1000 nodes: CenterPoint- 159057ms, Save-38ms, Load-38ms, ShortestPath- 156119ms, TSP-*.
+
+10,000 nodes: CenterPoint- *, Save-38ms, Load-38ms, ShortestPath*, TSP-*.
+
+100,000 nodes: CenterPoint-*, Save-38ms, Load-38ms, ShortestPath- *, TSP-*.
+
+1,000,000 nodes: CenterPoint- *, Save-38ms, Load-38ms, ShortestPath- *, TSP-*.
+
+As we can see from the results, the same functions we used in Ex2(Java) run much slower in Ex3(Python).
+
 All the tests above been tested on the computer with the properties below:
 
 Operating system:	Windows 11 Home
